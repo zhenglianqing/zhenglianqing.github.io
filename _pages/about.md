@@ -23,7 +23,7 @@ Studies at Tongji University. I am co-supervised by Prof. Zhu Xichan and Prof. B
 My research interests include 3D Object Detection, Occupancy Prediction, 4D Radar Perception, Multimodal Fusion, and Data Closed-Loop. My recent research focuses on End-to-End autonomous driving and Vision-Language-Action (VLA) models. I am currently actively seeking job opportunities and research collaborations.   <a href='https://scholar.google.cz/citations?user=gZfyMFwAAAAJ'><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzhenglianqing%2Fzhenglianqing.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
 
 # 📖 Educations
-- *2019.09 - present*, Ph.D. (Integrated Master's and Ph.D. Program) in the School of Automotive
+- *2019.09 - 2026.12*, Ph.D. (Integrated Master's and Ph.D. Program) in the School of Automotive
 Studies, Tongji University, Shanghai. 
 - *2015.09 - 2019.07*, B.E. in the School of Automotive
 Studies, Harbin Institute of Technology, Weihai.
