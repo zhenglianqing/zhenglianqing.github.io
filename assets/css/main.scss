@@ -40,6 +40,41 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+.inline-logo {
+    display: inline-block;
+    height: 1.2em;
+    width: auto;
+    max-width: 4em;
+    object-fit: contain;
+    vertical-align: -0.2em;
+}
+
+.inline-logo-tongji {
+    position: relative;
+    display: inline-block;
+    width: 1.5em;
+    height: 1.2em;
+    overflow: hidden;
+    vertical-align: -0.2em;
+
+    img {
+        position: absolute;
+        width: 2.56em;
+        height: 2.56em;
+        max-width: none;
+        left: -0.525em;
+        top: -0.75em;
+        // Show the boat symbol only, excluding the surrounding name and ring.
+        clip-path: circle(33.5% at 50% 50%);
+    }
+}
+
+.inline-logo--symbol {
+    width: 1.2em;
+    object-fit: cover;
+    object-position: left;
+}
+
 .paper-box {
     display: flex;
     justify-content: left;
